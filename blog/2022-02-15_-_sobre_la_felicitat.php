@@ -35,7 +35,7 @@ emoció egoista, creada per l'avarícia.
 
 <p>
 En canvi la joia és compassió. La joia és entregar-te a algú altre, o a alguna
-altra cosa. En la seva subtilesa i soledat, és molt és potent que el plaer.
+altra cosa. En la seva subtilesa i soledat, és molt més potent que el plaer.
 </p>
 
 <p>
