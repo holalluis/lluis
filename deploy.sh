@@ -5,6 +5,9 @@ git add *
 git commit -am 'update'
 git push
 
+#regenera rss
+bash genera-rss.sh > rss.xml
+
 #desplega la web al servidor
 # -h  human readable format
 # -P  mostra progrés

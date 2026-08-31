@@ -2,8 +2,8 @@
 <h1>La tornada de Jesús</h1><hr>
 <div><code>2026-08-31</code><div><hr><article>
 <p>
-  Penso que seria molt graciós que es descobrís que una de les religions és
-  100% correcta.
+  Penso que seria molt graciós que es descobrís que resulta que una de les
+  religions és 100% correcta.
 </p>
 <p>Com d'estúpides se sentirien totes les altres religions, a nivell mundial?</p>
 <p>
