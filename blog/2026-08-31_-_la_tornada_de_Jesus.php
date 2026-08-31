@@ -2,13 +2,13 @@
 <h1>La tornada de Jesús</h1><hr>
 <div><code>2026-08-31</code><div><hr><article>
 <p>
-  Penso que seria molt graciós que es descobrís que resulta que una de les
-  religions és 100% correcta.
+  Penso que seria molt graciós que es descobrís que una de les religions
+  resulta ser 100% correcta.
 </p>
 <p>Com d'estúpides se sentirien totes les altres religions, a nivell mundial?</p>
 <p>
   Imagina que ets cristià, tota la teva vida. Un dia mors i de cop veus a Vishnu:<br>
-  -"Merda, no m'hi he acostat ni de lluny... I ara on se suposa que vaig a parar?"
+  -"Merda, no m'hi he ni acostat. Ni de lluny... I ara on se suposa que vaig a parar?"
 <p>
   Fa poc vaig aprendre que en algunes religions no et poden cremar, ja que si
   et cremen no vas al cel.<br>
