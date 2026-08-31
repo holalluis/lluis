@@ -38,7 +38,7 @@ Déu estava creant a Adam i de cop va dir:
 
 Un dia parlava amb un amic que treballa en un sanatori, i m'explicava com de comú és que els pacients pensin que són Jesús.
 
-Arreu del món, a tots els sanatoris, sempre tenen 1 o 2 persones que es creuen Jesús.
+Arreu del món, a tots els sanatoris, sempre tenen 1 o 2 persones que afirmen ser Jesús.
 
 És un número molt gran de persones.
 
