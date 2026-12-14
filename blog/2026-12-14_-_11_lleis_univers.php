@@ -37,7 +37,8 @@
   <dt>5. Principi de Peter</dt>
   <dd>
     En les jerarquies, les persones tendim a ascendir fins que arribem a un
-    càrrec pel qual som incompetents. I llavors ens hi estanquem.
+    càrrec pel qual som incompetents.<br>
+    I llavors ens hi estanquem.
   </dd>
 
   <dt>6. Llei de Hick</dt>
@@ -54,7 +55,7 @@
 
   <dt>8. Efecte Dunning-Kruger</dt>
   <dd>
-    Com menys sabem sobre un tema, més tendència tenim a sobreestimar el que
+    Quant menys sabem sobre un tema, més tendència tenim a sobreestimar el que
     sabem sobre aquell tema.
   </dd>
 
